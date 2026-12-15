@@ -1,5 +1,5 @@
 import React from "react";
-import { FaGithub, FaLinkedin } from "react-icons/fa6";
+import { FaGithub } from "react-icons/fa6";
 import ScrambleText from "../components/ScrambleText";
 import { contacts, profile } from "../data/profile";
 import { delay } from "../hooks/useReveal";
@@ -76,15 +76,6 @@ const Hero: React.FC = () => {
                   className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:border-ink"
                 >
                   <FaGithub className="h-4 w-4" />
-                </a>
-                <a
-                  href={contacts.linkedin.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="LinkedIn"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface text-ink transition-colors hover:border-ink"
-                >
-                  <FaLinkedin className="h-4 w-4" />
                 </a>
               </div>
             </div>

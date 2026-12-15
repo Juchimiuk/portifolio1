@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { FaCheck, FaGithub, FaLinkedin, FaRegCopy, FaWhatsapp } from "react-icons/fa6";
+import { FaCheck, FaGithub, FaRegCopy, FaWhatsapp } from "react-icons/fa6";
 import { contacts, navHref, navItems, profile } from "../data/profile";
 
 /**
@@ -92,7 +92,6 @@ const Footer: React.FC<{ home?: boolean }> = ({ home = true }) => {
 
   const badges = [
     { ...contacts.github, icon: <FaGithub aria-hidden="true" />, small: "Código no" },
-    { ...contacts.linkedin, icon: <FaLinkedin aria-hidden="true" />, small: "Perfil no" },
     { ...contacts.whatsapp, icon: <FaWhatsapp aria-hidden="true" />, small: "Conversar no" },
   ];
 

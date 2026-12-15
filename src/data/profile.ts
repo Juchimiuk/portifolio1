@@ -7,12 +7,11 @@
 
 export const profile = {
   name: "Juchimiuk",
-  role: "Desenvolvedor de Software",
+  role: "Desenvolvedor Full-stack",
   headline:
-    "Construo aplicações web com React e TypeScript, do desenho da interface à integração com APIs.",
-  // TODO: troque pelo que você está buscando de verdade (CLT, PJ, freela, remoto…).
-  availability: "Aberto a novas oportunidades",
-  location: "Santa Catarina, Brasil",
+    "Construo aplicações web e mobile com React, React Native e Node.js, do desenho da interface ao deploy.",
+  availability: "Aberto a vagas remotas, híbridas e presenciais (CLT ou PJ)",
+  location: "Itajaí, SC, Brasil",
   photo: "/juckIcon2.png",
   // TODO: salve o PDF em public/curriculo.pdf — hoje o arquivo não existe.
   cv: "/curriculo.pdf",
@@ -31,11 +30,10 @@ export const contacts = {
     value: "juchimiukdev@gmail.com",
     href: "mailto:juchimiukdev@gmail.com",
   },
-  // TODO: confirme o número COM DDD. Formato do link: https://wa.me/55DDNUMERO
   whatsapp: {
     label: "WhatsApp",
-    value: "(+55) 98847-8664",
-    href: "https://wa.me/55988478664",
+    value: "(+55) 47 98847-8664",
+    href: "https://wa.me/5547988478664",
     external: true,
   },
   github: {
@@ -44,18 +42,11 @@ export const contacts = {
     href: "https://github.com/Juchimiuk",
     external: true,
   },
-  // TODO: confirme a URL real do seu perfil.
-  linkedin: {
-    label: "LinkedIn",
-    value: "linkedin.com/in/juchimiuk",
-    href: "https://www.linkedin.com/in/juchimiuk",
-    external: true,
-  },
 } satisfies Record<string, Contact>;
 
 export const about = {
   paragraphs: [
-    "Desenvolvedor full stack com foco em front-end, com 2 anos de experiência na construção de aplicações web e mobile com React, TypeScript e Node.js.",
+    "Desenvolvedor full stack com foco em front-end. Desde 2025, construo aplicações web e mobile com React, TypeScript e Node.js.",
     "Na Index Administração de Condomínios, desenvolvo interfaces e sistemas internos que transformam processos complexos em experiências simples e intuitivas, que dispensam treinamento. Em paralelo, crio o Ritza, aplicativo para treinadores de corrida, no qual atuo desde o design da experiência até a integração com serviços externos.",
     "Técnico em Desenvolvimento de Sistemas pelo SESI SENAI e concluindo Análise e Desenvolvimento de Sistemas na Univali.",
   ],
@@ -153,24 +144,24 @@ export const journey: JourneyItem[] = [
   },
   {
     id: "univali",
-    period: "2025 — hoje",
+    period: "2025 — 2027",
     title: "Análise e Desenvolvimento de Sistemas",
     place: "Univali",
     type: "Formação",
-    description: "Graduação em andamento.",
+    description: "Graduação em andamento, com conclusão prevista para o fim de 2027.",
   },
   {
     id: "index",
-    period: "2025 — hoje",
-    title: "Desenvolvedor de Software",
+    period: "mar. 2025 — hoje",
+    title: "Desenvolvedor Front-end",
     place: "Index Administração de Condomínios",
     type: "Trabalho",
     description:
-      "Desenvolvimento e manutenção das aplicações web internas da empresa com React e TypeScript.",
-    // TODO: 2–3 coisas concretas que você entregou lá.
+      "Sistemas web com React, TypeScript e Tailwind CSS e, desde 2026, features no back-end com Node.js, Prisma e PostgreSQL.",
     points: [
-      "Integração das aplicações com APIs internas e externas",
-      "Melhorias de desempenho em telas usadas no dia a dia da equipe",
+      "Criei o painel em que os funcionários disparam as automações em n8n (Superlógica e Paybox), que poupam de 2 a 3 horas de trabalho manual por dia",
+      "Reduzi o carregamento de telas de 16 s para 3 s, enxugando respostas da API e adicionando paginação",
+      "Atendo os chamados dos sistemas, do diagnóstico à correção, e publico o front-end em produção",
     ],
   },
 ];
