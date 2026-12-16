@@ -46,7 +46,7 @@ const Hero: React.FC = () => {
               </a>
               <a
                 href={profile.cv}
-                download
+                download={profile.cvFileName}
                 className="inline-flex items-center rounded-full border border-ink/20 bg-surface px-6 py-3 text-sm font-semibold text-ink transition-colors hover:border-ink"
               >
                 Baixar currículo

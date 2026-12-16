@@ -127,7 +127,7 @@ const Header: React.FC<{ home?: boolean }> = ({ home = true }) => {
         <div className="flex items-center gap-2">
           <a
             href={profile.cv}
-            download
+            download={profile.cvFileName}
             className={[
               "hidden rounded-full px-5 py-2 text-sm font-semibold transition-colors duration-300 md:inline-flex",
               dark ? "bg-white text-ink hover:bg-white/85" : "bg-ink text-white hover:bg-ink-soft",
@@ -179,7 +179,7 @@ const Header: React.FC<{ home?: boolean }> = ({ home = true }) => {
             <li>
               <a
                 href={profile.cv}
-                download
+                download={profile.cvFileName}
                 className="mt-2 block rounded-full bg-ink px-5 py-3 text-center text-sm font-semibold text-white"
               >
                 Baixar currículo

@@ -1,0 +1,132 @@
+% Currículo de Henrique Juchimiuk Pereira
+%
+% Como gerar o PDF: abra no Overleaf (overleaf.com, grátis), crie um projeto em branco,
+% cole este arquivo e compile com pdfLaTeX, que é o padrão de lá.
+%
+% Feito para os sistemas de triagem (ATS) lerem bem: uma coluna só, sem ícones,
+% sem tabelas e sem imagens, texto selecionável, sem hifenizar palavras no fim da
+% linha (para "TypeScript" não virar "Type-Script") e com o texto real de cada letra
+% gravado no PDF (para os acentos não saírem quebrados).
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage[a4paper,top=1.3cm,bottom=1.3cm,left=1.5cm,right=1.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks,unicode]{hyperref}
+
+% Grava no PDF o caractere de cada letra (acentos, ligaduras como "fi").
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\hypersetup{
+  pdftitle={Currículo — Henrique Juchimiuk Pereira},
+  pdfauthor={Henrique Juchimiuk Pereira},
+  pdfsubject={Desenvolvedor Full-stack},
+  pdfkeywords={React, React Native, Node.js, TypeScript, JavaScript, PostgreSQL, Prisma, Tailwind CSS, n8n}
+}
+
+\definecolor{destaque}{HTML}{1D4ED8}
+\definecolor{suave}{HTML}{555B63}
+
+% Sem hifenização e com margem direita solta.
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\frenchspacing
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+
+\setlist[itemize]{leftmargin=1.2em, label=\textbullet, itemsep=1.5pt, parsep=0pt, topsep=3pt}
+
+\newcommand{\sep}{\enspace\textperiodcentered\enspace}
+
+% #1 cargo ou nome do projeto, #2 empresa ou descrição, #3 período
+\newcommand{\entrada}[3]{%
+  {\large\textbf{#1}}\sep #2\hfill{\small\color{suave}#3}\par
+}
+
+\newcommand{\competencia}[2]{\textbf{#1:} #2\par\vspace{1.5pt}}
+
+\begin{document}
+
+% ---------- Cabeçalho ----------
+{\fontsize{22}{26}\selectfont\bfseries Henrique Juchimiuk Pereira}\par
+\vspace{3pt}
+{\large\bfseries\color{destaque}Desenvolvedor Full-stack\sep React, React Native e Node.js}\par
+\vspace{5pt}
+{\color{suave}Itajaí, SC, Brasil. Aberto a vagas remotas, híbridas e presenciais, CLT ou PJ.\par
+\href{mailto:juchimiukdev@gmail.com}{juchimiukdev@gmail.com}\sep
+\href{tel:+5547988478664}{+55 47 98847-8664}\sep
+\href{https://portifolio.juchimiuk.tech}{portifolio.juchimiuk.tech}\sep
+\href{https://github.com/Juchimiuk}{github.com/Juchimiuk}\par}
+
+% ---------- Resumo ----------
+\section*{Resumo}
+Desenvolvedor full-stack com foco em front-end. Desde março de 2025, na Index, administradora condominial e aeronáutica, construo sistemas web com React, TypeScript e Tailwind CSS, priorizando a usabilidade. Desde 2026, também entrego features no back-end com Node.js e Prisma. Criei o painel em que os funcionários disparam automações em n8n que substituem de 2 a 3 horas de trabalho manual por dia. Em paralelo, criei e desenvolvi sozinho o \textbf{Ritza}, app para assessorias esportivas aprovado na App Store em dezembro de 2026, com React Native, Node.js e PostgreSQL. Cursando Análise e Desenvolvimento de Sistemas na Univali.
+
+% ---------- Experiência ----------
+\section*{Experiência}
+\entrada{Desenvolvedor Front-end}{Index, administradora condominial e aeronáutica}{mar. 2025 a hoje}
+{\color{suave}Santa Catarina, Brasil. Cargo registrado: Auxiliar de Desenvolvedor de Software. Equipe de 3 desenvolvedores.\par}
+\begin{itemize}
+  \item \textbf{Criei o painel de automações} da administradora, usado hoje por 3 funcionários: cada um entra com o próprio login e dispara as automações de que precisa.
+  \item \textbf{Recriei e corrigi automações em n8n} integradas à Superlógica e ao Paybox, que anexam comprovantes e removem anexos. Feito à mão, esse trabalho levava de \textbf{2 a 3 horas por dia}.
+  \item \textbf{Reduzi o carregamento de telas de 16 s para 3 s}, enxugando respostas da API que traziam dados desnecessários e adicionando paginação.
+  \item Desenvolvo as interfaces com \textbf{React, TypeScript e Tailwind CSS}, com foco em usabilidade: dashboards com Chart.js, autenticação, acesso por perfil e proteção de dados sensíveis, como tokens e chaves.
+  \item Desde 2026, \textbf{desenvolvo no back-end com Node.js, Prisma e PostgreSQL}: APIs REST, tabelas e consultas no banco e \textbf{relatórios em PDF} gerados com templates Handlebars.
+  \item \textbf{Atendo os chamados} que os usuários abrem pelo WhatsApp, do diagnóstico à correção: cerca de 15 por mês na fase de testes, hoje de 3 a 4. Nas automações, investigo as falhas pelos logs de execução do n8n.
+  \item \textbf{Publico o front-end em produção} pelo Coolify e estimo os prazos das minhas tarefas com o líder técnico e o dono da empresa. Meus pull requests passam pela revisão do líder; nas férias dele, fiquei responsável por revisar e aprovar as minhas próprias entregas.
+\end{itemize}
+
+% ---------- Projetos ----------
+\section*{Projetos}
+\entrada{Ritza}{App para assessorias esportivas, produto próprio}{na App Store desde dez. 2026}
+{\color{suave}\href{https://ritza.com.br}{ritza.com.br}\sep
+\href{https://apps.apple.com/br/app/ritza-app-para-assessorias/id6813259612}{apps.apple.com/br/app/id6813259612}\par}
+\begin{itemize}
+  \item Criei e desenvolvi sozinho, desde jul. 2026, do banco de dados ao deploy: \textbf{app iOS em React Native e Expo}, web do professor e painel interno em React e \textbf{API em Node.js} com PostgreSQL e Prisma, publicada no Coolify.
+  \item SaaS multi-tenant: cada assessoria é um ambiente isolado. Em uso hoje por 1 professor e 6 alunos.
+  \item \textbf{Integração com Strava e Garmin}: importa os treinos do aluno e envia o treino planejado ao relógio. Tem corrida guiada por GPS com voz, chat em tempo real com Socket.io e notificações push.
+  \item \textbf{Segurança:} JWT com revogação por versão do token, senhas com bcrypt, tokens do Strava e da Garmin \textbf{cifrados com AES-256-GCM}, validação com Zod e rate limiting.
+  \item \textbf{Testes automatizados} em 46 arquivos (node:test) cobrindo as regras de negócio, como cobrança, permissões e recordes. Jobs agendados de lembrete de treino e de alerta de aluno inativo.
+\end{itemize}
+{\small\color{suave}\textbf{Stack:} React Native, Expo, TypeScript, React, Vite, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL, Socket.io, Zod, Stripe, Docker\par}
+
+% ---------- Competências ----------
+\section*{Competências}
+\competencia{Linguagens}{TypeScript, JavaScript, SQL}
+\competencia{Mobile}{React Native, Expo, EAS Build, TestFlight e App Store Connect}
+\competencia{Front-end}{React, Vite, Tailwind CSS, Radix UI, Chart.js, design responsivo}
+\competencia{Back-end}{Node.js, Express, APIs REST, Zod, Socket.io, jobs agendados, relatórios em PDF com Handlebars}
+\competencia{Dados}{PostgreSQL, Prisma (schema e migrations)}
+\competencia{Automação e integrações}{n8n, Superlógica, Paybox, Strava, Garmin, Stripe, Google Cloud Storage}
+\competencia{Segurança}{autenticação JWT com revogação, acesso por perfil, bcrypt, AES-256-GCM, rate limiting}
+\competencia{Ferramentas}{Git, GitHub, Docker, Coolify, Vercel}
+\competencia{Práticas}{testes automatizados, pull requests com revisão de código, deploy do front-end, estimativa de tarefas, atendimento de chamados em produção, investigação de falhas por logs}
+\competencia{IA no trabalho}{Claude Code de forma estruturada no Ritza: defino o modelo de dados, o plano e os resultados esperados, e reviso o que ele vai fazer antes de aplicar. A IA acelera a implementação e me ajuda a resolver erros e a conhecer soluções que eu ainda não dominava.}
+
+% ---------- Formação ----------
+\section*{Formação}
+\textbf{Análise e Desenvolvimento de Sistemas}, Univali. Cursando desde 2025, conclusão prevista para o fim de 2027.\par
+\vspace{1.5pt}
+\textbf{Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio}, SESI SENAI. 2022 a 2024, 1.200 horas.\par
+
+% ---------- Idiomas ----------
+\section*{Idiomas}
+\textbf{Português:} nativo.\par
+\vspace{1.5pt}
+\textbf{Inglês:} intermediário, na leitura e na escrita.\par
+
+\end{document}

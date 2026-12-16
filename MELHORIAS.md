@@ -1,13 +1,12 @@
 # Pendências
 
-Atualizado em 15/12/2026.
+Atualizado em 16/12/2026.
 
 O conteúdo da home está em `src/data/profile.ts` e o da página do Ritza em
 `src/data/ritza.ts`.
 
 ## Quebra hoje
 
-- [ ] **Currículo:** salvar o PDF em `public/curriculo.pdf`. Os botões "Baixar currículo" dão 404 até lá.
 - [ ] **Preview de link:** criar `public/og.png` (1200×630).
 - [ ] **LinkedIn:** ainda não há perfil; os links foram tirados do site. Ao criar, voltar com `contacts.linkedin` e os ícones no hero e no footer.
 
@@ -25,6 +24,7 @@ O conteúdo da home está em `src/data/profile.ts` e o da página do Ritza em
 
 ## Feito
 
+- [x] Currículo em `public/curriculo.pdf`, baixado como `Henrique-Juchimiuk-Curriculo.pdf` (16/12)
 - [x] WhatsApp com DDD 47 (15/12)
 - [x] Cargo "Desenvolvedor Full-stack" no hero e no título (15/12)
 - [x] Experiência: "desde 2025" no lugar de "2 anos" (15/12)

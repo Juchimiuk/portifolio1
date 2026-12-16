@@ -175,7 +175,7 @@ const Footer: React.FC<{ home?: boolean }> = ({ home = true }) => {
             © {year} {profile.name} · {profile.location}
           </span>
           <span>Feito com React e TypeScript</span>
-          <a href={profile.cv} download className="footer-pill">
+          <a href={profile.cv} download={profile.cvFileName} className="footer-pill">
             Baixar currículo
           </a>
           <a href={home ? "#inicio" : "#"} className="footer-top">
