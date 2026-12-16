@@ -136,11 +136,11 @@ export type JourneyItem = {
 export const journey: JourneyItem[] = [
   {
     id: "senai",
-    period: "2023 — 2024",
-    title: "Técnico em Desenvolvimento de Sistemas",
+    period: "2022 — 2024",
+    title: "Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio",
     place: "SESI SENAI",
     type: "Formação",
-    description: "Algoritmos, estruturas de dados e engenharia de software.",
+    description: "1.200 horas. Algoritmos, estruturas de dados e engenharia de software.",
   },
   {
     id: "univali",
