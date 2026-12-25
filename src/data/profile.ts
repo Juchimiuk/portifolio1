@@ -13,7 +13,7 @@ export const profile = {
   availability: "Aberto a vagas remotas, híbridas e presenciais (CLT ou PJ)",
   location: "Itajaí, SC, Brasil",
   photo: "/juckIcon2.png",
-  // Gerado a partir do currículo (Claude Doc). Ao atualizar o currículo, gere o PDF de novo.
+  // Gerado a partir de curriculo/vagas/henrique-juchimiuk-curriculo.html. Ao atualizar o currículo, gere o PDF de novo.
   cv: "/curriculo.pdf",
   cvFileName: "Henrique-Juchimiuk-Curriculo.pdf",
 };
