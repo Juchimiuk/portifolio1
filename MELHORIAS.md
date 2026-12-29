@@ -12,7 +12,7 @@ O conteúdo da home está em `src/data/profile.ts` e o da página do Ritza em
 
 ## Decisões de conteúdo
 
-- [ ] **Ritza:** o app está na App Store desde dez. 2026; falta pôr o link na página do Ritza. Confirmar que a sincronização com o Garmin, os lembretes, a cobrança de vagas extras e os widgets estão funcionando; confirmar se pode usar as telas com nomes de alunos. Uso real hoje: 1 professor e 6 alunos.
+- [ ] **Ritza:** confirmar que a sincronização com o Garmin e o Apple Health, a corrida por GPS, os lembretes e os widgets estão funcionando em produção. A tela da turma no app saiu do estudo de caso por mostrar nomes e fotos de alunos; trocar por um print com dados de demonstração. Uso real hoje: 1 professor e 6 alunos.
 
 ## Código
 

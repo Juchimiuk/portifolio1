@@ -12,7 +12,7 @@ export const profile = {
     "Construo aplicações web e mobile com React, React Native e Node.js, do desenho da interface ao deploy.",
   availability: "Aberto a vagas remotas, híbridas e presenciais (CLT ou PJ)",
   location: "Itajaí, SC, Brasil",
-  photo: "/juckIcon2.png",
+  photo: "/henrique.jpg",
   // Gerado a partir de curriculo/vagas/henrique-juchimiuk-curriculo.html. Ao atualizar o currículo, gere o PDF de novo.
   cv: "/curriculo.pdf",
   cvFileName: "Henrique-Juchimiuk-Curriculo.pdf",
@@ -128,9 +128,10 @@ export type JourneyItem = {
   period: string;
   title: string;
   place: string;
-  type: "Trabalho" | "Formação";
+  type: "Trabalho" | "Formação" | "Projeto próprio";
   description: string;
   points?: string[];
+  link?: { label: string; href: string };
 };
 
 // Ordem: do mais antigo ao mais recente.
@@ -164,6 +165,16 @@ export const journey: JourneyItem[] = [
       "Reduzi o carregamento de telas de 16 s para 3 s, enxugando respostas da API e adicionando paginação",
       "Atendo os chamados dos sistemas, do diagnóstico à correção, e publico o front-end em produção",
     ],
+  },
+  {
+    id: "ritza",
+    period: "jul. 2026 — hoje",
+    title: "Criador e desenvolvedor",
+    place: "Ritza",
+    type: "Projeto próprio",
+    description:
+      "Plataforma para assessorias esportivas, com app publicado na App Store em dezembro de 2026 e em uso por uma turma real. Faço sozinho o produto, o design e o código.",
+    link: { label: "Ver estudo de caso", href: "/projetos/ritza/" },
   },
 ];
 

@@ -58,13 +58,6 @@ const Hero: React.FC = () => {
             className="enter flex items-end gap-5 md:col-span-5 md:justify-end"
             style={delay(950)}
           >
-            <img
-              src={profile.photo}
-              alt={`Foto de ${profile.name}`}
-              width={442}
-              height={565}
-              className="h-auto w-28 rounded-2xl object-cover sm:w-36"
-            />
             <div className="pb-1 text-sm">
               <p className="text-graphite">{profile.location}</p>
               <div className="mt-3 flex gap-2">

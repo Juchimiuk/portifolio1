@@ -1,16 +1,27 @@
 import React from "react";
-import { about } from "../data/profile";
+import { about, profile } from "../data/profile";
 
 const About: React.FC = () => {
   return (
     <section id="sobre" className="border-t border-line py-20 sm:py-28">
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-5 sm:px-8 md:grid-cols-12">
-        <h2
-          data-reveal
-          className="font-display text-4xl font-bold tracking-tight md:col-span-4 sm:text-5xl"
-        >
-          Sobre mim
-        </h2>
+        <div className="md:col-span-4">
+          <h2
+            data-reveal
+            className="font-display text-4xl font-bold tracking-tight sm:text-5xl"
+          >
+            Sobre mim
+          </h2>
+          <img
+            data-reveal
+            src={profile.photo}
+            alt={`Foto de ${profile.name}`}
+            width={1254}
+            height={1254}
+            loading="lazy"
+            className="mt-8 h-auto w-56 rounded-3xl object-cover md:w-full md:max-w-72"
+          />
+        </div>
 
         <div className="md:col-span-8">
           <div data-reveal className="space-y-5 text-lg leading-relaxed text-ink/85 sm:text-xl">

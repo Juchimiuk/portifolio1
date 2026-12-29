@@ -1,4 +1,5 @@
 import React from "react";
+import { FaArrowRight } from "react-icons/fa6";
 import { journey } from "../data/profile";
 
 const Journey: React.FC = () => {
@@ -7,7 +8,7 @@ const Journey: React.FC = () => {
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 sm:px-8 md:grid-cols-12">
         <div data-reveal className="md:col-span-4">
           <h2 className="font-display text-4xl font-bold tracking-tight sm:text-5xl">Trajetória</h2>
-          <p className="mt-4 leading-relaxed text-graphite">Trabalho e formação, do começo até hoje.</p>
+          <p className="mt-4 leading-relaxed text-graphite">Trabalho, formação e projeto próprio, do começo até hoje.</p>
         </div>
 
         <ol className="timeline relative md:col-span-8">
@@ -46,6 +47,15 @@ const Journey: React.FC = () => {
                     </li>
                   ))}
                 </ul>
+              )}
+              {item.link && (
+                <a
+                  href={item.link.href}
+                  className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-signal-ink underline-offset-4 hover:underline"
+                >
+                  {item.link.label}
+                  <FaArrowRight className="h-3 w-3" aria-hidden="true" />
+                </a>
               )}
             </li>
           ))}
